@@ -1,0 +1,11 @@
+I implemented the Last Seat technical assessment in Python, dividing the solution into four parts.
+
+In Part 1, I implemented request validation. I checked each unique request ID and applied the validation rules in the exact order specified in the requirements.
+
+In Part 2, I implemented the reservation process. I used dictionaries and sets to manage temporary holds, sold seats and cancellations. I also implemented automatic expiration of holds after 300 seconds.
+
+In Part 3, I implemented party seating and waiting queue management. I searched for adjacent seats in each coach and selected the best available block according to the given priority rules. When a party left, I freed its seats and checked the waiting queue.
+
+In Part 4, I used Dynamic Programming to optimize group bookings. I considered different combinations of accepted groups and assigned them to coaches to maximize the total number of seats sold.
+
+I used CSV files for input and output, separated the logic into Python files, and tested the generated results against the expected outputs where applicable.
